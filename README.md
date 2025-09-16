@@ -1,4 +1,4 @@
-# 🎲 Random Quotes App (Next.js + Context API)
+# Random Quotes App (Next.js + Context API)
 
 This is a **learning project** built with Next.js (App Router).  
 It demonstrates the core React concepts:
@@ -24,7 +24,7 @@ It demonstrates the core React concepts:
 ```bash
 # clone the repo
 git clone https://github.com/AysT13/context-random-quotes.git
-cd <your-repo-name>
+cd context-random-quotes
 
 # install dependencies
 npm install
